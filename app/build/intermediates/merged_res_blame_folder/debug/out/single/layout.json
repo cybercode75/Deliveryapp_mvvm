@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.deliverystore.app-mergeDebugResources-3:/layout/item_cart.xml",
+        "source": "com.deliverystore.app-main-6:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.deliverystore.app-mergeDebugResources-3:/layout/activity_order.xml",
+        "source": "com.deliverystore.app-main-6:/layout/activity_order.xml"
+    },
+    {
+        "merged": "com.deliverystore.app-mergeDebugResources-3:/layout/activity_product_detail.xml",
+        "source": "com.deliverystore.app-main-6:/layout/activity_product_detail.xml"
+    },
+    {
+        "merged": "com.deliverystore.app-mergeDebugResources-3:/layout/activity_cart.xml",
+        "source": "com.deliverystore.app-main-6:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "com.deliverystore.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.deliverystore.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.deliverystore.app-mergeDebugResources-3:/layout/item_product.xml",
+        "source": "com.deliverystore.app-main-6:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.deliverystore.app-mergeDebugResources-3:/layout/item_order.xml",
+        "source": "com.deliverystore.app-main-6:/layout/item_order.xml"
+    },
+    {
+        "merged": "com.deliverystore.app-mergeDebugResources-3:/layout/activity_home.xml",
+        "source": "com.deliverystore.app-main-6:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.deliverystore.app-mergeDebugResources-3:/layout/activity_checkout.xml",
+        "source": "com.deliverystore.app-main-6:/layout/activity_checkout.xml"
+    }
+]

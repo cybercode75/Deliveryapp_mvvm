@@ -1,0 +1,8 @@
+-keep class com.deliverystore.data.model.** { *; }
+-keep class retrofit2.** { *; }
+-keep class okhttp3.** { *; }
+-keep class com.google.gson.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn retrofit2.**
+-dontwarn okhttp3.**
